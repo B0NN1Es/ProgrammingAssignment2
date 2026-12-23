@@ -55,8 +55,8 @@ cacheSolve <- function(x, ...) { #"cacheSolve" = name of function, "function()" 
 
 # How to use?
 # 1. Create a matrix (e.g. "myMatrix <- matrix(c(1, 2, 3, 4), nrow = 2)")
-# 2. Define makeCacheMatrix() by running code lines 10-28
-# 3. Define cacheSolve() by running code lines 33-50
+# 2. Define makeCacheMatrix() by running code lines 12-30
+# 3. Define cacheSolve() by running code lines 37-54
 # 4. Create the special matrix object by using "makeCacheMatrix()" (e.g. "specialMatrix <- makeCacheMatrix(myMatrix)")
 # 5. Optional - Check whether the cache is empty (e.g. "specialMatrix$getsolve()" - it should return "Null" as we still did not calculate inverse)
 # 6. Calculate the inverse for the first time by using "cacheSolve()" (e.g. "cacheSolve(specialMatrix)")
